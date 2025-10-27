@@ -19,4 +19,10 @@ Ele permite que novos usuários sejam cadastrados, armazenando suas informaçõe
 
 ---
 
+##  Conceitos Aplicados
+- Padrão de projeto **MVC (Model-View-Controller)**  
+- Comunicação **Java ↔ MySQL via JDBC**  
+- Criação e uso de **Stored Procedures**  
+- Tratamento de erros e **mensagens de feedback ao usuário**  
+- Organização modular e boas práticas de código  
 
