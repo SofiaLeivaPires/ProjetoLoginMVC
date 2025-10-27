@@ -1,0 +1,30 @@
+CREATE DATABASE bd_login;
+USE bd_login;
+
+CREATE TABLE usuarios (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ login VARCHAR(50) NOT NULL,
+ senha VARCHAR(50) NOT NULL
+);
+
+DROP PROCEDURE IF EXISTS PROC_CADASTRO;
+DELIMITER $$
+
+CREATE PROCEDURE PROC_CADASTRO(IN p_login VARCHAR(50), IN p_senha VARCHAR(50))
+BEGIN
+    INSERT INTO usuarios (login, senha) VALUES (p_login, p_senha);
+END$$
+
+DELIMITER ;
+
+DROP PROCEDURE IF EXISTS PROC_LOGIN;
+DELIMITER $$
+
+CREATE PROCEDURE PROC_LOGIN(IN p_login VARCHAR(50), IN p_senha VARCHAR(50))
+BEGIN
+    SELECT * FROM usuarios WHERE login = p_login AND senha = p_senha;
+END$$
+
+DELIMITER ;
+
+select * from usuarios;
